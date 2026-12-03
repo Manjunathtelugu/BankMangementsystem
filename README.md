@@ -77,6 +77,3 @@ Common problems
 Access denied for user root: the password in DBConnection does not match your MySQL password.
 Can't connect to MySQL server on localhost:3306: the MySQL service is not running. On Windows, start it with net start MySQL80 in an Administrator PowerShell.
 ClassNotFoundException for the MySQL driver: the jar file is missing from the classpath. Run the commands from the folder that contains the jar.
-Note
-
-Never upload your real database password to GitHub. Keep a placeholder in the code before you push.
